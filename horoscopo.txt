@@ -1,0 +1,13 @@
+FECHA|2026-12-26
+1|Una invitación sencilla puede convertirse en el mejor momento de tu sábado.|Antes de lanzarte a algo nuevo, cierra ese pendiente que te sigue dando vueltas.|Gasta energía en una caminata y volverás con la cabeza más liviana.|9|rojo
+2|Un gesto casero, como preparar algo rico, dirá más que un discurso.|Hoy conviene revisar con calma lo que se fue en las fiestas y ordenar tus prioridades.|Date permiso para una siesta sin culpa y disfrútala.|6|verde oliva
+3|Una conversación que empieza en broma puede terminar acercándote mucho a alguien.|Anota esa idea que aparece de repente, porque en enero podría serte útil.|Un rato lejos del teléfono te ayudará a escucharte mejor.|14|amarillo
+4|La nostalgia te invita a llamar a alguien que echas de menos.|Delegar una tarea pequeña te dará un respiro y mejores resultados.|Estar cerca del mar, o simplemente mirar el horizonte, te devolverá la calma.|2|blanco
+5|Tu buen humor atrae miradas, pero quien más importa quiere que también escuches.|Es buen día para imaginar tus metas del próximo año y escribir la primera.|Pon música y baila un poco, aunque nadie te acompañe.|1|dorado
+6|Deja pasar ese detalle imperfecto y notarás cuánto cariño hay detrás.|Ordenar un cajón, una agenda o una carpeta te hará sentir que avanzas.|No todo necesita un plan: deja un par de horas libres para improvisar.|23|beige
+7|Decir con franqueza lo que prefieres evitará un malentendido y abrirá una buena charla.|Escucha las dos versiones antes de tomar partido en un asunto compartido.|Rodéate de algo bello, como flores, una película o un atardecer.|7|rosado
+8|Mostrar un poco de vulnerabilidad puede acercarte más que guardar el misterio.|Una pista que parecía menor te ayudará a entender mejor una situación pendiente.|Suelta un enojo viejo y empezarás el año con menos equipaje.|11|burdeos
+9|Un plan espontáneo trae risas y quizás una sorpresa agradable.|Tu entusiasmo contagia, así que aprovéchalo para proponer esa idea que venías guardando.|Salir a un lugar distinto, aunque quede cerca, renovará tu ánimo.|3|morado
+10|Deja que te regaloneen, porque en plena temporada de cumpleaños te lo has ganado.|Reconoce lo que lograste este año antes de ponerte la próxima exigencia.|Hoy el descanso también cuenta como tarea cumplida.|8|café
+11|Alguien valora tu manera distinta de ver las cosas y querrá saber más.|Una conversación informal puede darte un enfoque fresco para un proyecto.|Probar algo por primera vez le pondrá chispa al fin de semana.|17|turquesa
+12|Tu intuición te dirá quién necesita hoy un abrazo o un mensaje cariñoso.|Aterriza un sueño en un primer paso pequeño y posible.|Escribir, dibujar o escuchar música te ayudará a recargar energía.|12|celeste
